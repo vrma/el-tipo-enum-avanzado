@@ -1,22 +1,21 @@
 package com.example;
 
 public class App {
-	
+
     public static void main(String[] args) {
     	
-    	/* El enum tiene un metodo que se llama values(), que permite iterar a traves de las
-    	 * constantes del enum y mostrar el ordinal asociado a dicha constante el nombre de tipo
-    	 * String de la propia constante */
+    	// Frecuencia de visitantes al Zoo en SPRING
+    	System.out.println("Frecuencia de visitantes al Zoo en Primavera");
+    	Season.SPRING.printExpectedVisitors();
     	
-    	// Primero utilizando sentencia for mejorado
     	
-    	for (Season season : Season.values()) {
-    		
-    		System.out.println("nombre de la constante:  " + season.name() 
-    		           + ", ordinal: " + season.ordinal());
-    	}
+    	System.out.println("Frecuencia de visitantes al Zoo en Verano");
+    	Season.SUMMER.printExpectedVisitors();
+    
+    	// Horario de visitas al Zoo en Verano
+    	System.out.println("El horario de visitas al Zoo en Verano es: " + 
+    			Season.SUMMER.getHours());
     	
-    	// Segundo utilizando operaciones de agregado
     	
     }
 }
